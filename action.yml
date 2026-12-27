@@ -3,8 +3,8 @@ description: 'Open issue if CFITSIO has a new release.'
 author: 'pllim'
 inputs:
   CFITSIO_CHECK_N_DAYS:
-    description: 'Only a release made in this last N number of days counts as new'
-    default: 7
+    description: 'Deprecated. The action now checks for an existing issue for the latest version.'
+    deprecationMessage: 'Remove CFITSIO_CHECK_N_DAYS. Announcements no longer use an age cutoff.'
     required: false
   GITHUB_TOKEN:
     description: 'GitHub token'

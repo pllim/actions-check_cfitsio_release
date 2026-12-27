@@ -4,8 +4,8 @@
   "description": "Open a GitHub issue if CFITSIO has a new release.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc && ncc build lib/main.js"
+    "test": "tsc && node --test",
+    "build": "tsc && ncc build lib/index.js"
   },
   "repository": {
     "type": "git",
@@ -24,6 +24,7 @@
     "node-fetch": "^3.3.2"
   },
   "devDependencies": {
+    "@types/node": "^24.19.5",
     "@vercel/ncc": "^0.45.0",
     "typescript": "^7.0.2"
   }
